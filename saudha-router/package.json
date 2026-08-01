@@ -1,0 +1,15 @@
+{
+  "name": "saudha-router",
+  "version": "0.1.0",
+  "description": "Saudha's model router — the spine.",
+  "type": "module",
+  "main": "router.js",
+  "scripts": {
+    "start": "node router.js",
+    "test": "node router.js --yes \"handle the Munjz re-engagement\""
+  },
+  "dependencies": {
+    "openai": "^4.104.0",
+    "dotenv": "^16.4.5"
+  }
+}
